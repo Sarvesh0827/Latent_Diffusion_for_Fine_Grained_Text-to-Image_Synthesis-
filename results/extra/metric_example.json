@@ -1,0 +1,95 @@
+{
+  "success": {
+    "image": "results/extra/swap_images/C_400k/pair00_side0_seed1.png",
+    "side": 0,
+    "seed": 1,
+    "correct_caption": "a small bird with a red crown and a black throat",
+    "swapped_caption": "a small bird with a black crown and a red throat",
+    "aligned": 0.31642603874206543,
+    "swapped": 0.3098812401294708
+  },
+  "failure": {
+    "image": "results/extra/swap_images/C_400k/pair00_side1_seed1.png",
+    "side": 1,
+    "seed": 1,
+    "correct_caption": "a small bird with a black crown and a red throat",
+    "swapped_caption": "a small bird with a red crown and a black throat",
+    "aligned": 0.3031778633594513,
+    "swapped": 0.3064906597137451
+  },
+  "all": [
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side0_seed0.png",
+      "side": 0,
+      "seed": 0,
+      "correct_caption": "a small bird with a red crown and a black throat",
+      "swapped_caption": "a small bird with a black crown and a red throat",
+      "aligned": 0.30120956897735596,
+      "swapped": 0.2884165644645691
+    },
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side0_seed1.png",
+      "side": 0,
+      "seed": 1,
+      "correct_caption": "a small bird with a red crown and a black throat",
+      "swapped_caption": "a small bird with a black crown and a red throat",
+      "aligned": 0.31642603874206543,
+      "swapped": 0.3098812401294708
+    },
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side0_seed2.png",
+      "side": 0,
+      "seed": 2,
+      "correct_caption": "a small bird with a red crown and a black throat",
+      "swapped_caption": "a small bird with a black crown and a red throat",
+      "aligned": 0.3131504952907562,
+      "swapped": 0.3014853894710541
+    },
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side0_seed3.png",
+      "side": 0,
+      "seed": 3,
+      "correct_caption": "a small bird with a red crown and a black throat",
+      "swapped_caption": "a small bird with a black crown and a red throat",
+      "aligned": 0.31388744711875916,
+      "swapped": 0.30445587635040283
+    },
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side1_seed0.png",
+      "side": 1,
+      "seed": 0,
+      "correct_caption": "a small bird with a black crown and a red throat",
+      "swapped_caption": "a small bird with a red crown and a black throat",
+      "aligned": 0.27262255549430847,
+      "swapped": 0.2855311930179596
+    },
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side1_seed1.png",
+      "side": 1,
+      "seed": 1,
+      "correct_caption": "a small bird with a black crown and a red throat",
+      "swapped_caption": "a small bird with a red crown and a black throat",
+      "aligned": 0.3031778633594513,
+      "swapped": 0.3064906597137451
+    },
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side1_seed2.png",
+      "side": 1,
+      "seed": 2,
+      "correct_caption": "a small bird with a black crown and a red throat",
+      "swapped_caption": "a small bird with a red crown and a black throat",
+      "aligned": 0.3007464110851288,
+      "swapped": 0.30871129035949707
+    },
+    {
+      "image": "results/extra/swap_images/C_400k/pair00_side1_seed3.png",
+      "side": 1,
+      "seed": 3,
+      "correct_caption": "a small bird with a black crown and a red throat",
+      "swapped_caption": "a small bird with a red crown and a black throat",
+      "aligned": 0.27078375220298767,
+      "swapped": 0.25900912284851074
+    }
+  ],
+  "selection": "seed 1, chosen because the head is clearly visible"
+}

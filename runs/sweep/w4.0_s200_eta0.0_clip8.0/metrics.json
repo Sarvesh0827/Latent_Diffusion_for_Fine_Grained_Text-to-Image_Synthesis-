@@ -1,0 +1,22 @@
+{
+  "experiment": "C",
+  "checkpoint": "runs\\unet_C\\unet_ema.pt",
+  "step": 500000,
+  "weights": "ema",
+  "n_params": 81128580,
+  "n_generated": 2048,
+  "split": "train",
+  "n_real": 5994,
+  "guidance_w": 4.0,
+  "ddim_steps": 200,
+  "ddim_eta": 0.0,
+  "x0_clip": 8.0,
+  "extra_updates": 0,
+  "batch_size": 32,
+  "seed": 0,
+  "clip_similarity": 0.2952421009540558,
+  "clip_score": 29.52420997619629,
+  "clip_r_precision": 0.08447265625,
+  "swap": {},
+  "fid": 24.685428329808673
+}

@@ -1,0 +1,17 @@
+{
+  "A": {
+    "last_logged_step": 399900,
+    "mean_loss_375k_400k": 0.1274609223501869,
+    "mean_loss_last_25k": 0.12765403366833925
+  },
+  "B": {
+    "last_logged_step": 499900,
+    "mean_loss_375k_400k": 0.12935386590659617,
+    "mean_loss_last_25k": 0.125479455627501
+  },
+  "C": {
+    "last_logged_step": 499900,
+    "mean_loss_375k_400k": 0.12853012643009423,
+    "mean_loss_last_25k": 0.12510696325451134
+  }
+}

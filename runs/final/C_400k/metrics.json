@@ -1,0 +1,36 @@
+{
+  "experiment": "C",
+  "checkpoint": "runs\\unet_C\\unet_step400000.pt",
+  "step": 400000,
+  "weights": "ema",
+  "n_params": 81128580,
+  "n_generated": 10000,
+  "split": "test",
+  "n_real": 5794,
+  "guidance_w": 4.0,
+  "ddim_steps": 200,
+  "ddim_eta": 0.0,
+  "x0_clip": 8.0,
+  "extra_updates": 0,
+  "batch_size": 32,
+  "seed": 0,
+  "clip_similarity": 0.29405638575553894,
+  "clip_score": 29.405637741088867,
+  "clip_r_precision": 0.0912,
+  "swap": {
+    "aligned_clip": 0.30685558391269296,
+    "swapped_clip": 0.30507680430309847,
+    "swap_accuracy": 0.578125,
+    "chance": 0.5,
+    "n_images": 256,
+    "prompts": [
+      "a small bird with a red crown and a black throat",
+      "a small bird with a black crown and a red throat",
+      "a yellow bird with a white belly and blue wings",
+      "a yellow bird with a blue belly and white wings"
+    ]
+  },
+  "fid": 20.684135715074575,
+  "inception_score_imagenet": 5.7093400955200195,
+  "inception_score_std": 0.19785210490226746
+}

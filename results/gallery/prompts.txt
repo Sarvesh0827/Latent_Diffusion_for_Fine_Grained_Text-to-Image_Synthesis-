@@ -1,0 +1,14 @@
+1. a small bird with a bright red body and black wings
+2. a small yellow bird with black wings
+3. this bird is bright blue all over with a short pointed beak
+4. a white bird with black wing tips and a long orange beak
+5. a brown bird with a speckled white chest
+6. a black bird with a red patch on its wing
+7. a small bird with a grey back and an orange belly
+8. this bird has a white belly, black head and a long tail
+9. a green bird with a red throat and a long thin beak
+10. a large seabird with a white head and dark grey wings
+11. a small bird with a red crown and a black throat
+12. a small bird with a black crown and a red throat
+
+Models at 400k, guidance 4.0, DDIM 200 steps, clip 8.0. Same noise for A, B and C. Grids are not hand-picked.

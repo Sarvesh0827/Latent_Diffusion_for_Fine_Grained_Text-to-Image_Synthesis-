@@ -1,0 +1,32 @@
+from __future__ import annotations
+
+from pathlib import Path
+from typing import Any
+
+import torch
+
+
+def save_checkpoint(path: str | Path, payload: dict[str, Any]) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    torch.save(payload, tmp)
+    tmp.replace(path)
+
+
+def load_checkpoint(path: str | Path, map_location: str | torch.device = "cpu") -> dict[str, Any]:
+    path = Path(path)
+    if not path.is_file():
+        raise FileNotFoundError(f"checkpoint not found: {path}")
+    return torch.load(path, map_location=map_location, weights_only=False)
+
+
+def unet_state_dict(ckpt: dict[str, Any], use_ema: bool = True) -> dict[str, Any]:
+    """Pick UNet weights from a checkpoint, preferring the EMA copy.
+
+    In unet_last.pt / unet_step*.pt, "model" holds the raw weights and
+    ckpt["ema"]["shadow"] the averaged ones. In unet_ema.pt both are the average.
+    """
+    if use_ema and isinstance(ckpt.get("ema"), dict) and "shadow" in ckpt["ema"]:
+        return ckpt["ema"]["shadow"]
+    return ckpt["model"] if "model" in ckpt else ckpt

@@ -1,0 +1,22 @@
+# secrets
+.env
+*.env
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+# data, features and model weights (too large for Git)
+/data/
+/cache/
+*.pt
+*.tgz
+*.zip
+# bulky run outputs
+runs/**/generated/
+runs/**/tb/
+runs/eval_real_*/
+results/vae_recon_test/
+results/swap_search/
+results/extra/swap_images/
+results/gallery/images/
+*.log

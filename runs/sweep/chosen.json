@@ -1,0 +1,7 @@
+{
+  "guidance_w": 4.0,
+  "ddim_steps": 200,
+  "ddim_eta": 0.0,
+  "x0_clip": 8.0,
+  "train_fid_2048": 24.685428329808673
+}

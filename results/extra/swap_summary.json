@@ -1,0 +1,168 @@
+{
+  "prompt_pairs": [
+    [
+      "a small bird with a red crown and a black throat",
+      "a small bird with a black crown and a red throat"
+    ],
+    [
+      "a yellow bird with a white belly and blue wings",
+      "a yellow bird with a blue belly and white wings"
+    ],
+    [
+      "a bird with a red head and a gray body",
+      "a bird with a gray head and a red body"
+    ],
+    [
+      "a bird with a black head and a yellow body",
+      "a bird with a yellow head and a black body"
+    ],
+    [
+      "a bird with a blue head and a white body",
+      "a bird with a white head and a blue body"
+    ],
+    [
+      "a bird with black wings and a yellow belly",
+      "a bird with yellow wings and a black belly"
+    ],
+    [
+      "a bird with brown wings and a white belly",
+      "a bird with white wings and a brown belly"
+    ],
+    [
+      "a bird with blue wings and a orange belly",
+      "a bird with orange wings and a blue belly"
+    ],
+    [
+      "a bird with a red breast and a black back",
+      "a bird with a black breast and a red back"
+    ],
+    [
+      "a bird with a yellow breast and a brown back",
+      "a bird with a brown breast and a yellow back"
+    ],
+    [
+      "a bird with a white breast and a blue back",
+      "a bird with a blue breast and a white back"
+    ],
+    [
+      "a bird with black wings and a red tail",
+      "a bird with red wings and a black tail"
+    ],
+    [
+      "a bird with white wings and a black tail",
+      "a bird with black wings and a white tail"
+    ],
+    [
+      "a bird with a yellow crown and black wings",
+      "a bird with a black crown and yellow wings"
+    ],
+    [
+      "a bird with a blue crown and brown wings",
+      "a bird with a brown crown and blue wings"
+    ],
+    [
+      "a bird with a black throat and a white belly",
+      "a bird with a white throat and a black belly"
+    ],
+    [
+      "a bird with a red throat and a yellow belly",
+      "a bird with a yellow throat and a red belly"
+    ],
+    [
+      "a bird with a yellow beak and a black head",
+      "a bird with a black beak and a yellow head"
+    ],
+    [
+      "a bird with a black beak and a white head",
+      "a bird with a white beak and a black head"
+    ],
+    [
+      "a bird with a orange head and black wings",
+      "a bird with a black head and orange wings"
+    ]
+  ],
+  "seeds_per_prompt": 64,
+  "chance": 0.5,
+  "scorers": {
+    "vit_b32": {
+      "A_400k": {
+        "accuracy": 0.5093749761581421,
+        "ci95": [
+          0.49101561307907104,
+          0.5316406488418579
+        ],
+        "n_images": 2560
+      },
+      "B_400k": {
+        "accuracy": 0.53125,
+        "ci95": [
+          0.5121093988418579,
+          0.5531250238418579
+        ],
+        "n_images": 2560
+      },
+      "C_400k": {
+        "accuracy": 0.5316406488418579,
+        "ci95": [
+          0.5038964748382568,
+          0.5625
+        ],
+        "n_images": 2560
+      },
+      "C_minus_A_400k": {
+        "difference": 0.02226562425494194,
+        "ci95": [
+          0.0,
+          0.04531250149011612
+        ]
+      },
+      "C_minus_B_400k": {
+        "difference": 0.0003906250058207661,
+        "ci95": [
+          -0.02773437462747097,
+          0.02890625037252903
+        ]
+      }
+    },
+    "vit_l14": {
+      "A_400k": {
+        "accuracy": 0.508984386920929,
+        "ci95": [
+          0.49687498807907104,
+          0.5218750238418579
+        ],
+        "n_images": 2560
+      },
+      "B_400k": {
+        "accuracy": 0.510937511920929,
+        "ci95": [
+          0.49726563692092896,
+          0.5257812738418579
+        ],
+        "n_images": 2560
+      },
+      "C_400k": {
+        "accuracy": 0.498046875,
+        "ci95": [
+          0.47187501192092896,
+          0.520703136920929
+        ],
+        "n_images": 2560
+      },
+      "C_minus_A_400k": {
+        "difference": -0.010937499813735485,
+        "ci95": [
+          -0.03515625,
+          0.01015624962747097
+        ]
+      },
+      "C_minus_B_400k": {
+        "difference": -0.012890624813735485,
+        "ci95": [
+          -0.04023437574505806,
+          0.01210937462747097
+        ]
+      }
+    }
+  }
+}

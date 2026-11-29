@@ -1,0 +1,24 @@
+# Python 3.10-3.12. Install the CUDA build of PyTorch FIRST:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#   pip install -r requirements.txt
+torch>=2.6
+torchvision>=0.21
+transformers>=4.44,<5
+numpy
+pillow
+pyyaml
+tqdm
+requests
+tensorboard
+matplotlib
+
+# VAE perceptual loss and evaluation
+lpips
+torchmetrics
+torch-fidelity
+pytorch-fid
+
+# Optional: dataset download and the presentation brief
+gdown
+reportlab
+python-pptx

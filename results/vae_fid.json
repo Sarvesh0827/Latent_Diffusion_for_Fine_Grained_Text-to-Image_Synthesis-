@@ -1,0 +1,6 @@
+{
+  "vae_reconstruction_fid_full_test": 2.7750823951168684,
+  "scipy_cross_check": 2.7750823951107293,
+  "vae_reconstruction_fid_first_1000": 7.883275596278281,
+  "n_test": 5794
+}

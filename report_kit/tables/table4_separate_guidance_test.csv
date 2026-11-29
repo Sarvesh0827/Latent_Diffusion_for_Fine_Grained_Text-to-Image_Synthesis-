@@ -1,0 +1,5 @@
+"Sampling","Images","FID","CLIP sim","R-prec (%)"
+"Old settings (w=3, 50 steps, clip 5)","10,000","28.11","0.2917","7.3"
+"Standard guidance w=4","10,000","20.52","0.2963","8.9"
+"Standard guidance w=4","30,000","20.11","0.2955","8.8"
+"Separate w_g=4, w_l=6","10,000","19.71","0.2988","10.9"

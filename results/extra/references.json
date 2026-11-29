@@ -1,0 +1,26 @@
+{
+  "vit_b32": {
+    "real_photos": {
+      "n": 5794,
+      "clip_similarity": 0.2978226840496063,
+      "clip_r_precision": 0.12012426648256817
+    },
+    "model_C_no_text": {
+      "n": 2048,
+      "clip_similarity": 0.2716646194458008,
+      "clip_r_precision": 0.01025390625
+    }
+  },
+  "vit_l14": {
+    "real_photos": {
+      "n": 5794,
+      "clip_similarity": 0.25675997138023376,
+      "clip_r_precision": 0.1256472212633759
+    },
+    "model_C_no_text": {
+      "n": 2048,
+      "clip_similarity": 0.21756339073181152,
+      "clip_r_precision": 0.00830078125
+    }
+  }
+}
