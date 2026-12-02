@@ -477,7 +477,7 @@ def build() -> None:
                      " (private repository; access on request).")
 
     p.h1("ACKNOWLEDGMENT")
-    p.para("We would like to express our sincere gratitude to Professor Taehee Jong for giving us the opportunity to work on this project and for the guidance throughout the course. The feedback on our progress presentation, which asked us to explain the three model designs, the evaluation metrics, the baseline and the model inputs more clearly, helped us improve this work.", indent=False)
+    p.para("We would like to express our sincere gratitude to Professor Taehee Jeong for giving us the opportunity to work on this project and for the guidance throughout the course. The feedback on our progress presentation, which asked us to explain the three model designs, the evaluation metrics, the baseline and the model inputs more clearly, helped us improve this work.", indent=False)
 
     p.h1("REFERENCES")
     for i, key in enumerate(list(CITED), 1):
